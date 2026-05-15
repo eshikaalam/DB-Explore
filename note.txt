@@ -1,0 +1,43 @@
+=> if __name__ == '__main__': -> it ensures that the codes in this block are only useable for that script.
+If the other classes of .py scripts are imported, this '__main__' won't be executing in another scripts
+
+=> QWidget is the parent class of other widgets and can be used 
+as a container for other widgters, a filler to fill blank areas
+
+=> QLabel:  a QWidget obect configured to display simple text and
+images
+
+=> QlineEdit:  single-line text-entry widget used in a data-entry or login form.
+
+=>  QTextEdit provides us with the capability to enter multi-line text.
+
+=> QTabWidget, sometimes known as a notebook widget in other toolkits, allows us to have
+ multiple pages selectable by tabs. They’re very useful for breaking complex interfaces into
+smaller chunks 
+
+=> lambda in PyQt: creates a small temporary function, delays execution until the signal fires
+
+*--------userProfile.py-----------------*
+
+=> The images list contains the specific file locations that will be used for both the blue 
+background and the user’s profile image in the top part of the window. Using a for loop, 
+iterate through the list’s items, create a QLabel object for each, instantiate a QPixmap 
+object, set the pixmap for the label, and if the image is the profile image, center it in the 
+window using move(). Using move() and absolute positioning, you can easily overlap 
+images, but you will need to load the images in order from the bottom-most image to the 
+top-most.
+
+=>QFileDialog => The QFileDialog class can be used to open and select files or directories on your 
+computer. This dialog class is useful for opening, saving, and naming files.
+To open a local file, the QFileDialog method getOpenFileName() is used.
+
+file_name, ok = QFileDialog.getOpenFileName(self,
+"Open File", "/Users/user_name/Desktop/",
+"Image Files (*.png *.jpg *.bmp)")
+
+The first argument is the parent of the dialog box.
+
+=> QInputDialog: QInputDialog is a native dialog in PyQt that can be used to receive input from the user. 
+The input is a single value that can be a string, a number, or an item from a list.
+
+** Why seperate createAction() is needed in richtext_notepad.py?

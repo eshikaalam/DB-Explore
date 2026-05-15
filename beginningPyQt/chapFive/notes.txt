@@ -1,0 +1,5 @@
+abcdef
+The user can choose between two file extensions
+Rather than closing a window and opening a new one when the user selects New from 
+the File menu,
+The  
